@@ -19,7 +19,7 @@ Seems not working now.
 ## Event mode
 * `Event.Url`: `string`. URL for quest selection page which include target quest.  
 ex. `http://game.granbluefantasy.jp/#quest/extra`
-* `Lua.Script`: `string`. Patch for combat script.
+* `Lua.Script`: `string`. Patch for combat script.  
 ex. `scripts/Halo/VeryHard.lua`
 * `Quest.Url`: `string`. URL for quest.  
 ex. `http://game.granbluefantasy.jp/#quest/supporter/510031/5`
