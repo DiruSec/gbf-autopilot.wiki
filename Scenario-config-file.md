@@ -16,10 +16,15 @@ Won't be effected by language.
 * `Summon.Reroll`: `boolean`. Do a trial battle to reroll summon when existing summon dosen't match what you preferred.  
 Seems not working now.
 
+* `Lua.Script`: `string`. Path for combat script.  
+ex. `scripts/Halo/VeryHard.lua`
+
 ## Event mode
 * `Event.Url`: `string`. URL for quest selection page which include target quest.  
 ex. `http://game.granbluefantasy.jp/#quest/extra`
-* `Lua.Script`: `string`. Patch for combat script.  
-ex. `scripts/Halo/VeryHard.lua`
 * `Quest.Url`: `string`. URL for quest.  
 ex. `http://game.granbluefantasy.jp/#quest/supporter/510031/5`
+
+## Scheduling mode
+* `Lua.SchedulingScript`: `string`. Path for scheduling script.   
+ex. `scripts/Schedule/AutoHard.lua`
