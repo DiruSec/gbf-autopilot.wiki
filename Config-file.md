@@ -10,4 +10,5 @@ Define game language. Used for searching game window.
 Define pilot mode. Default is `Event`.  
 Althought named `Event`, it can still be used in Free Quest or Extra Quest. Main Quest not tested yet.  
 * `ScenarioConfig`
-Define `json` config file path here. Format should match the mode you set in `mode` section.
+Define `json` config file path here, which will be used for detailed config.
+Format should match the mode you set in `mode` section.
